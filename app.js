@@ -1,19 +1,19 @@
 const portfolio = {
     "tema": {
         "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
+        "corFundo": "#542234",
         "corCard": "#1e293b",
         "corTexto": "#f8fafc"
     },
     "perfil": {
-        "nome": "Seu Nome Aqui",
-        "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "nome": "Caio Campos",
+        "cargo": "Estudante de Tecnologia",
+        "resumo": "Às vezes eu codigo mas não é muito minha praia não",
+        "foto": "./assets/easy.png",
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
+                "url": "https://github.com/iamcaiocampos"
             },
             {
                 "rotulo": "LinkedIn",
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Meu nome é Caio Campos e estudo desenvolvimento de sistemas no SENAI."
         },
         {
             "id": "habilidades",
