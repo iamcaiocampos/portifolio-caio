@@ -2,7 +2,7 @@ const portfolio = {
     "tema": {
         "corPrimaria": "#2563eb",
         "corFundo": "#542234",
-        "corCard": "#1e293b",
+        "corCard": "#121429",
         "corTexto": "#f8fafc"
     },
     "perfil": {
